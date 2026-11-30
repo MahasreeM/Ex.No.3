@@ -74,6 +74,9 @@ Missing word: Sunlight
 
 Completed sentence: Plants require sufficient sunlight, water and nutrients for healthy growth.
 ```
+<img width="873" height="802" alt="image" src="https://github.com/user-attachments/assets/17ecf883-5247-4259-8f74-6e934695e2eb" />
+
+
 4. Preceding Question Prompting
 Definition: Preceding Question Prompting is a technique in which a question is presented before the main instruction to establish context and guide the AI in generating a more relevant and meaningful response. The preceding question helps the AI understand the background of the task before answering.
 
@@ -85,6 +88,7 @@ Output (AI Generated Response):
 ```
 Soil moisture is important because plants need water to absorb nutrients, maintain healthy roots and support their growth. Too little water can cause plants to wilt, while too much water may damage roots and waste resources.
 ```
+<img width="1307" height="868" alt="image" src="https://github.com/user-attachments/assets/cfdc000e-4214-4080-ae28-ee4dfdad2286" />
 
 ### Conclusion 
 
@@ -94,5 +98,5 @@ Result: The various types of Prompts are executed successfully with generated th
 
 
 
-# Result: Thus the Prompts were exected succcessfully.
+
 
